@@ -6,13 +6,13 @@ A beginner quant project for my learning
 Goals for the projects
 
 Landmark One (In Progress):
-Implement Black Scholes, Monte Carlo and Binomial Tree scripts for simple european options
+Implement Black Scholes, Implied Black Scholes, implement Greeks and Non European options and use Numerical Methods
 
 Landmark Two:
-Pull some type of data (Need more thought on this)
+Do the same for Binomial and Monte Carlos
 
 Landmark Three:
-Implement Greeks and Non European Options (Asian, Exotic), a to ultilize numerical method approaches
+Pull some type of data (Need more thought on this)
 
 Landmark Four:
 Create an interactive frontend version of the project
